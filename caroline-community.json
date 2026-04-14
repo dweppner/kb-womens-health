@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "name": "Women's Health",
+  "files": [
+    {
+      "path": "adults/bone-health/sources/2026-04-14-calcium-vitamin-d-bone-health.md",
+      "sha256": "7c23800e24e8804f9823c0002295bef9346eb6296a85512eb49326894b5ec4e6"
+    },
+    {
+      "path": "adults/bone-health/sources/2026-04-14-osteoporosis-prevention.md",
+      "sha256": "c5e7c8679b074cfd676d5b6e5659c6a8b9c573d36dd473527b19f347d305347d"
+    },
+    {
+      "path": "adults/breast-health/sources/2026-04-14-breast-cancer-screening.md",
+      "sha256": "567b12c7b34d7e6e9fc9166bacc35aff871feeab8c2df14d5d5e0ca9d4637737"
+    },
+    {
+      "path": "adults/breast-health/sources/2026-04-14-breast-health-awareness.md",
+      "sha256": "9e6401d6323d75a9cfd46b4e4fd0d28a800c4cbdd011b7d8f69fad60c7c90e5a"
+    },
+    {
+      "path": "adults/hormones/sources/2026-04-14-cervical-cancer-screening.md",
+      "sha256": "c41e28904713809a8ec496a1438e1f8a68db610c4d33b1f4352c42326de9ebf0"
+    },
+    {
+      "path": "adults/hormones/sources/2026-04-14-iron-deficiency-women.md",
+      "sha256": "5a32701592dfc8fe5455914c8850e21c7197311e3ff6b77926fd7be74b75c97b"
+    },
+    {
+      "path": "adults/hormones/sources/2026-04-14-thyroid-disorders-women.md",
+      "sha256": "e4e008d3d85dbb4a86a02e7ea12deb4fc0cb17a25fa5a4e2a9dcd04fe82906ca"
+    },
+    {
+      "path": "adults/menopause/sources/2026-04-14-hormone-replacement-therapy.md",
+      "sha256": "9fb397f87cda2c52dd1830322e02c60454983d347b0a49305094362496a81da7"
+    },
+    {
+      "path": "adults/menopause/sources/2026-04-14-menopause-overview.md",
+      "sha256": "b2cd8b074001ae7c9ae5e59c6578a6387141d42d0afa9a38044dd975d9ed634d"
+    },
+    {
+      "path": "adults/pregnancy/sources/2026-04-14-postpartum-health.md",
+      "sha256": "36ff18f6783ac25c5639fb698e37cfaef7570775633b9462507810ccb49082fc"
+    },
+    {
+      "path": "adults/pregnancy/sources/2026-04-14-prenatal-care-guidelines.md",
+      "sha256": "602f5c9e064bd96001ff8231db6edeb1a29832aec3bb9ed211748405b9fcef7b"
+    },
+    {
+      "path": "adults/reproductive-health/sources/2026-04-14-endometriosis-overview.md",
+      "sha256": "6058fcd1e3978c2d33923221dd1c2b00c2e52ef34e0d59317fa27e7bb1a21fe5"
+    },
+    {
+      "path": "adults/reproductive-health/sources/2026-04-14-fertility-basics.md",
+      "sha256": "f39959acdabb9941d2bfe715b4406835d5e461cfe995e82b4ff74515e7f47cc2"
+    },
+    {
+      "path": "adults/reproductive-health/sources/2026-04-14-menstrual-cycle-hormones.md",
+      "sha256": "bb1565847f96c0687a641e48947c98ee5b5f978507b19c3191417372c1fc2f55"
+    },
+    {
+      "path": "adults/reproductive-health/sources/2026-04-14-pcos-diagnosis-management.md",
+      "sha256": "41427e07dc1af3672617288bc5ffe3ad57503918d278b48f4d6b2386a7ddd582"
+    }
+  ]
+}

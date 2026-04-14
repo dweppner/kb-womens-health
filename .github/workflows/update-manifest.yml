@@ -1,0 +1,45 @@
+name: Update Caroline Manifest
+on:
+  push:
+    paths:
+      - '*/*/sources/*.md'
+
+jobs:
+  manifest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate manifest
+        run: |
+          python3 << 'SCRIPT'
+          import json, hashlib, pathlib
+
+          NAME = "Women's Health"
+          DESCRIPTION = "Reproductive health, menopause, pregnancy, breast health, and bone health from A"
+
+          files = []
+          for md in sorted(pathlib.Path('.').glob('*/*/sources/*.md')):
+              sha = hashlib.sha256(md.read_bytes()).hexdigest()
+              files.append({'path': str(md), 'sha256': sha})
+
+          manifest = {
+              'version': 1,
+              'name': NAME,
+              'description': DESCRIPTION,
+              'files': files,
+          }
+
+          pathlib.Path('caroline-community.json').write_text(
+              json.dumps(manifest, indent=2) + '\n'
+          )
+          print(f'Updated manifest: {len(files)} files')
+          SCRIPT
+
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add caroline-community.json
+          git diff --staged --quiet || git commit -m "chore: update community manifest"
+          git push
